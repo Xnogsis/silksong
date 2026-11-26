@@ -1,0 +1,1380 @@
+{
+  "schema": 1,
+  "scope": "engine-and-streaming-content",
+  "version": "ac31f7a6a2e414c3f586008896ba5060547a6d5991afd13706a52b45a2e135e0",
+  "totalBytes": 2514079982,
+  "entries": [
+    {
+      "path": "Build/w-pt.data.unityweb",
+      "url": "Build/w-pt.data.unityweb",
+      "bytes": 15713905,
+      "sha256": "4eaa5080fc0bbbc4988ad1fed21a8d2e356d13da725559b39753ef849de163a5",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "Build/w-pt.wasm.unityweb",
+      "url": "Build/w-pt.wasm.unityweb",
+      "bytes": 21660955,
+      "sha256": "dcacdea2eb540833158dccb951abfec2d02ad39b340392544acc200a86711080",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Act_03_Intro.webm",
+      "url": "StreamingAssets/VideoClip/Act_03_Intro.webm",
+      "bytes": 1007663,
+      "sha256": "9f9bbbec720ac86ce98a7e6807086dd645f558663eafe432a482cfb901470a6e",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Bellbeast_Travel_Children.webm",
+      "url": "StreamingAssets/VideoClip/Bellbeast_Travel_Children.webm",
+      "bytes": 2245004,
+      "sha256": "b39aa02770f66ded3d096367e76cd50705eeceda8019f60e5fe5f9c068157562",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Bellbeast_Travel_Children_30.webm",
+      "url": "StreamingAssets/VideoClip/Bellbeast_Travel_Children_30.webm",
+      "bytes": 1578319,
+      "sha256": "1450c7c1f1e9d271540fb09b5e5e002a14569205be213f35e7f518bdc8aec2a6",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Bellbeast_Travel_Normal.webm",
+      "url": "StreamingAssets/VideoClip/Bellbeast_Travel_Normal.webm",
+      "bytes": 1917614,
+      "sha256": "22e7955f4eb96cba738923b68c37f4a016b017ee63d153cbe7364f99234fb5da",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Bellbeast_Travel_Normal_30.webm",
+      "url": "StreamingAssets/VideoClip/Bellbeast_Travel_Normal_30.webm",
+      "bytes": 1496634,
+      "sha256": "583d3f3a47c2ea96da7d883cca0ed93814ac9acb7dee33a754e94c1b36a05b29",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Bellhart_Intro.webm",
+      "url": "StreamingAssets/VideoClip/Bellhart_Intro.webm",
+      "bytes": 2623981,
+      "sha256": "9d4290d1dd027030f45e358e761b09688d582dc5f91236afc45efd048cb5fe7e",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/City_Reveal.webm",
+      "url": "StreamingAssets/VideoClip/City_Reveal.webm",
+      "bytes": 1743097,
+      "sha256": "d0dd14073bf2919e2ce0d39d0e4886a107346ecbdf46772a99fecf77ee55e3d2",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/City_Reveal_Inner.webm",
+      "url": "StreamingAssets/VideoClip/City_Reveal_Inner.webm",
+      "bytes": 1403457,
+      "sha256": "47cb4687ab8231cd3dce445d36f2c8c168678d2eb0945eb3c467c974ec9c2b60",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Diving_Bell.webm",
+      "url": "StreamingAssets/VideoClip/Diving_Bell.webm",
+      "bytes": 1118047,
+      "sha256": "a5065d610929fd79ce29035ef51369e12530f9d79cc949366cb97541fb60c558",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Doctor_Cure.webm",
+      "url": "StreamingAssets/VideoClip/Doctor_Cure.webm",
+      "bytes": 612727,
+      "sha256": "0a62eea2e22aaa4a4f7feddc212d87b0809ccd87a3b84855b16a36b4bd6bfcef",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Ending_A.webm",
+      "url": "StreamingAssets/VideoClip/Ending_A.webm",
+      "bytes": 6062169,
+      "sha256": "21c464d2b60aa957ab6e91e983b44475dd6645513e2b845c21f365749cfb9e55",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Ending_B.webm",
+      "url": "StreamingAssets/VideoClip/Ending_B.webm",
+      "bytes": 2254317,
+      "sha256": "097f973bc5cb5547b358ddb6ebca122d70cef7d64ee9b16cd4148e0d6fcf4f94",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Ending_C.webm",
+      "url": "StreamingAssets/VideoClip/Ending_C.webm",
+      "bytes": 4179969,
+      "sha256": "cacb401be5e23e0d31c2e1be04f6a711c7362b33f791d58776b9b5e11d16a083",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Ending_D.webm",
+      "url": "StreamingAssets/VideoClip/Ending_D.webm",
+      "bytes": 1091183,
+      "sha256": "c0924451aad96b29ad1ebdf415a01ba3d9da99c6b8e64cb8e772f3916fc53f25",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Ending_E.webm",
+      "url": "StreamingAssets/VideoClip/Ending_E.webm",
+      "bytes": 4347432,
+      "sha256": "cf12254088c1ab309d162189362258ab84eacb9b7fe5a65a32b61604e322c794",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Farsight.webm",
+      "url": "StreamingAssets/VideoClip/Farsight.webm",
+      "bytes": 1032328,
+      "sha256": "ac345f8760ff8cd1113a63a8a65bf35a8754796298774b1eea7dcc430f1a69b5",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Intro_Cinematic.webm",
+      "url": "StreamingAssets/VideoClip/Intro_Cinematic.webm",
+      "bytes": 6703144,
+      "sha256": "2ce831e542cc585a6607e7115bb623ee99786cd12bb174e07427c64356957e76",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Lace_Battle.webm",
+      "url": "StreamingAssets/VideoClip/Lace_Battle.webm",
+      "bytes": 5810625,
+      "sha256": "ca734d7825919f92367a7d1ff3bf43a13d8e3a1a409f5ce498ebd5ac4df8537a",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Last_Dive.webm",
+      "url": "StreamingAssets/VideoClip/Last_Dive.webm",
+      "bytes": 2664202,
+      "sha256": "6120ceff12cd54e6eb97b2713ed269db444202dca76e9eccfe4fb91f1f5ab99b",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Mr_Mushroom.webm",
+      "url": "StreamingAssets/VideoClip/Mr_Mushroom.webm",
+      "bytes": 2803264,
+      "sha256": "d79029f0181283dbbda2ae58f7ba93d850880f9d42dd76de19ca6ccfa201012b",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Pinstress_Battle.webm",
+      "url": "StreamingAssets/VideoClip/Pinstress_Battle.webm",
+      "bytes": 494665,
+      "sha256": "9d2b60ecb5486f4cf2f56fa243c589afd0a2a4606bf4cf1d082fbaafdcfb729f",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Plinney_Sharpen.webm",
+      "url": "StreamingAssets/VideoClip/Plinney_Sharpen.webm",
+      "bytes": 471007,
+      "sha256": "5ec490d3350bd7ded800b9cf5082decbcbdcce9b8ffa3347386629ea50d3138f",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Plinney_Sharpen_Oil.webm",
+      "url": "StreamingAssets/VideoClip/Plinney_Sharpen_Oil.webm",
+      "bytes": 566427,
+      "sha256": "461365f2a44b0aff4fc52d8d27c85b126e16342e1fd5925507031967fad5e169",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Red_Memory_Ritual.webm",
+      "url": "StreamingAssets/VideoClip/Red_Memory_Ritual.webm",
+      "bytes": 1255528,
+      "sha256": "ea4de29770f35e10a401806ebae1d6bdf8e4e1799fe007044a0b2ff5407d45b6",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Seamstress_Flash.webm",
+      "url": "StreamingAssets/VideoClip/Seamstress_Flash.webm",
+      "bytes": 229812,
+      "sha256": "cbbd3ac65e890571f7a95798732ac483b4bd105935d8a1a7488d1e99a257291d",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/VideoClip/Slab_Cinematic.webm",
+      "url": "StreamingAssets/VideoClip/Slab_Cinematic.webm",
+      "bytes": 462080,
+      "sha256": "a60c37e27167a23f6728bb2d9895946bd067d7f6dc4487032200a3d54a02b6bb",
+      "mime": "video/webm"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/cf1fd25e771d52098d1bacfb793670d7_monoscripts_e5a0065461e5d1414fb13593e185de7f.bundle",
+      "url": "StreamingAssets/aa/WebGL/cf1fd25e771d52098d1bacfb793670d7_monoscripts_e5a0065461e5d1414fb13593e185de7f.bundle",
+      "bytes": 63510,
+      "sha256": "e16d93e55bbb963e5ab6eeaa1d4b13cd6e75c0a0ba4eb41a9836e18fb21fe1de",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/cf1fd25e771d52098d1bacfb793670d7_unitybuiltinassets_b84e85d9fc2442d06e9179763035171b.bundle",
+      "url": "StreamingAssets/aa/WebGL/cf1fd25e771d52098d1bacfb793670d7_unitybuiltinassets_b84e85d9fc2442d06e9179763035171b.bundle",
+      "bytes": 328619,
+      "sha256": "1636d8e6d0416fab2ac96dc69006954bf185c6b734d4730fd733fcde5df88d2f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-achievementslist_assets_all_018bb38a0f240574e6794db52c4e69cf.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-achievementslist_assets_all_018bb38a0f240574e6794db52c4e69cf.bundle",
+      "bytes": 3379822,
+      "sha256": "f962d33702f46a4c69cae7ecac6433766196d57b3c817f781fac03f48f48c9ed",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animationcontrollers_assets_all_764fc8e760640c604c784d0608f474ce.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animationcontrollers_assets_all_764fc8e760640c604c784d0608f474ce.bundle",
+      "bytes": 578904,
+      "sha256": "ac29684dc8df13489b2f2c0ab09041faef0d78ed5aaac75273e46df4dd9d39b1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-belltownhouseanim_assets_all_1e8d4e735b275f12537f0aa3ae7c9ff8.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-belltownhouseanim_assets_all_1e8d4e735b275f12537f0aa3ae7c9ff8.bundle",
+      "bytes": 2658,
+      "sha256": "1c7bd6dd4de5bdc818de335bdcb1be25dfbc11b88c9164e6d411dc39229e0f3f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-blueassistantanim_assets_all_6b12eb8ec39deb2fd046ff0c8ab7eb86.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-blueassistantanim_assets_all_6b12eb8ec39deb2fd046ff0c8ab7eb86.bundle",
+      "bytes": 2797,
+      "sha256": "6ca006f91abfef5d95d227484ee07d363b9bb44fed413367d1b3665e405eeda6",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-bonewormblueturretanim_assets_all_e91021d3acd1d84b884265c9511b8c90.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-bonewormblueturretanim_assets_all_e91021d3acd1d84b884265c9511b8c90.bundle",
+      "bytes": 2585,
+      "sha256": "abec07b0c13e4bcfbdbd05f71c72ef2a02ead2d0784dda9294a1d0d310f64c49",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-bosses_assets_all_c2495e0f7436f32cf8619f7dd95eebf0.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-bosses_assets_all_c2495e0f7436f32cf8619f7dd95eebf0.bundle",
+      "bytes": 19498723,
+      "sha256": "1d77b24dfc41bc87420f370a0af382999c021b7e905ccd2dcc689ec8ec90b791",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-charmeffectanim_assets_all_8cec751ee2f48fa27ff95067b5a16e2a.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-charmeffectanim_assets_all_8cec751ee2f48fa27ff95067b5a16e2a.bundle",
+      "bytes": 2440,
+      "sha256": "719102520b7abd914bef8a4bb0999c2b533ca91d0c77d3eec92e1c3fb6ff20e2",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-clockworkdancersanim_assets_all_c3d6f32dc6421dfedbfd5d644d1dc36d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-clockworkdancersanim_assets_all_c3d6f32dc6421dfedbfd5d644d1dc36d.bundle",
+      "bytes": 3320,
+      "sha256": "dc03c689a0b36449fdf8bee1e16963de4b26b5e02ccc4b994bc2ce09b22e3241",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-crowmandaggeranim_assets_all_7b8b15bb94a00baef4c9f2a818cabd80.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-crowmandaggeranim_assets_all_7b8b15bb94a00baef4c9f2a818cabd80.bundle",
+      "bytes": 2992,
+      "sha256": "3f23298f78773f9da34f42277cc7ce7fbcb96742360d549855392796cd2ebf88",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-cutscene_assets_all_6088ab681e63b034a1b602249209347d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-cutscene_assets_all_6088ab681e63b034a1b602249209347d.bundle",
+      "bytes": 24006915,
+      "sha256": "532cab85918dbbce1235c032cf51fbfe78f5a13cd1d183eaf6403e6a6b667ca7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-effects_assets_all_9aab0f3b6b8f8c05cd2d618598948eea.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-effects_assets_all_9aab0f3b6b8f8c05cd2d618598948eea.bundle",
+      "bytes": 30037913,
+      "sha256": "9bc2849c6626683ed730595308f9e24d70bd995e80e8b53bafbe3e79554a26c9",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-enemies_assets_all_f1e88ecb663a959333361464ac120566.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-enemies_assets_all_f1e88ecb663a959333361464ac120566.bundle",
+      "bytes": 16063,
+      "sha256": "df80880796f03714ffb00e15493dd7b6bc4104026dc44f6f44a32516c60b9a7e",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-fleagamedodgeplat_assets_all_3e9e89f39031abc9057ddf528291c722.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-fleagamedodgeplat_assets_all_3e9e89f39031abc9057ddf528291c722.bundle",
+      "bytes": 10055,
+      "sha256": "146a9debe95bde9da44b6411b1dc559a9a58c3e02f4aed534f25500f7e6e069a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-groundsplat_assets_all_871c2ebfceaacebc08332c9be5982cae.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-groundsplat_assets_all_871c2ebfceaacebc08332c9be5982cae.bundle",
+      "bytes": 9460,
+      "sha256": "a6c2015781e57695b533404dfc469137c19b94f3f6d384c3e4f8a10f8d03b3a7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornet_assets_all_df96eceebcc563fac0a4c4d756348ec8.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornet_assets_all_df96eceebcc563fac0a4c4d756348ec8.bundle",
+      "bytes": 89583978,
+      "sha256": "1aaac7d616f6cc5168ed7a20389d00f0f02ed73863bd2888d7cb5e88ee143d27",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetanim_assets_all_6b0f0713dc706f20e23db8a486109580.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetanim_assets_all_6b0f0713dc706f20e23db8a486109580.bundle",
+      "bytes": 3106,
+      "sha256": "9eea3a16f844d46bb60ed31b73fc3883a5de01824d8e8ce4887ffd7c1f008ca6",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetcloaklessanim_assets_all_32925dacc283b8ba5e22f97bdc82e91b.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetcloaklessanim_assets_all_32925dacc283b8ba5e22f97bdc82e91b.bundle",
+      "bytes": 7442,
+      "sha256": "c826f6c66dea2ead6e41eb8a108f8d69408f34183520cc6ee6a29e0ea20e643b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweapondaggeranim_assets_all_c86d2b84a41244cd430f297e0edeac34.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweapondaggeranim_assets_all_c86d2b84a41244cd430f297e0edeac34.bundle",
+      "bytes": 3243,
+      "sha256": "0c9dcc817be36183c9b3cf5254c83a66a3418bc014ebbcfb8fcbecc333cb7dd1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweapondrilllanceanim_assets_all_ce374c9c319b8aed8d979d411c998c23.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweapondrilllanceanim_assets_all_ce374c9c319b8aed8d979d411c998c23.bundle",
+      "bytes": 3372,
+      "sha256": "16bba320ff4938a36fd472f275d3b63224093255aa5f5122023d0a36c3013f20",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponscytheanim_assets_all_1c2e302cc0922570db0388b650966467.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponscytheanim_assets_all_1c2e302cc0922570db0388b650966467.bundle",
+      "bytes": 3554,
+      "sha256": "9a42c72b6fd87c9f011400a4c3a58c8b135d5c5d70f7f6fd77e8f9c0de12a56a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponshamananim_assets_all_0b8916e43f1ce0c969b7977eb67445dc.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponshamananim_assets_all_0b8916e43f1ce0c969b7977eb67445dc.bundle",
+      "bytes": 3033,
+      "sha256": "80ef2eeed6f2215f0f3ff6688471503d2c13297a68f6088cd21c92f1e1d4e5c5",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponwarrioranim_assets_all_9dcca7ef1300eed8660dbfb17cfa3c69.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponwarrioranim_assets_all_9dcca7ef1300eed8660dbfb17cfa3c69.bundle",
+      "bytes": 3934,
+      "sha256": "2c3fe19920f4688a88a8c4da200aba8ac419154851b267855542d66f40101ce1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponwhipanim_assets_all_2f5ed2d4db04308152a3fb508ab6b901.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetcrestweaponwhipanim_assets_all_2f5ed2d4db04308152a3fb508ab6b901.bundle",
+      "bytes": 3248,
+      "sha256": "c2a1d1bdcde240f9d9b7deda8b9788db9260e95dc4e230a8f55c1d50aca14593",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetenemies_assets_all_9f3d5906ad5a54b6c762e508aea802c3.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetenemies_assets_all_9f3d5906ad5a54b6c762e508aea802c3.bundle",
+      "bytes": 32488514,
+      "sha256": "d0c09d3bd5b53c1245cd563da7f5eaeb74e45157384b99398aa40b3d50916755",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetneedolinwindy_assets_all_4890328483fe38bc938ff8368e7b64a0.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetneedolinwindy_assets_all_4890328483fe38bc938ff8368e7b64a0.bundle",
+      "bytes": 2807,
+      "sha256": "de80daec2f6aaeace62f4e867df6b6b2c5b784bfef90417663131c4952be466e",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetnpcs_assets_all_b07b6c9740de43a1fa7c0ceef545d3a9.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetnpcs_assets_all_b07b6c9740de43a1fa7c0ceef545d3a9.bundle",
+      "bytes": 32653598,
+      "sha256": "a51c847154e4cf55e333c4ff456a086c54495995620a7e591454a4dc8c9bcf0a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetsplashlarge_assets_all_ad60851cc29cffb07f9f7389c997855d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetsplashlarge_assets_all_ad60851cc29cffb07f9f7389c997855d.bundle",
+      "bytes": 28940,
+      "sha256": "0845090ca923a7e6830953487ebe13aee8db24ed9782ed805cf3fef30bce0789",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-hornetstrungupanim_assets_all_c6e684363608e2c9a1e5bad1734435ca.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-hornetstrungupanim_assets_all_c6e684363608e2c9a1e5bad1734435ca.bundle",
+      "bytes": 2656,
+      "sha256": "4c2611f6a74692f2d4865df32b0384353027320c9c437b6076d020c63cdf72aa",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-items_assets_all_11dc74905356e7b5d6054d16bfb31942.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-items_assets_all_11dc74905356e7b5d6054d16bfb31942.bundle",
+      "bytes": 68693,
+      "sha256": "f4c29c9e694b3131be87bf56a7d27d6c4b294473ff8c42338821921dfe8c2f3e",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-join_ring_animator_assets_all_6dc1b31454a73c287f124bf397cbb98c.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-join_ring_animator_assets_all_6dc1b31454a73c287f124bf397cbb98c.bundle",
+      "bytes": 9565,
+      "sha256": "a1dda4daee295bc150ac4f3ca19c7a82ce3cafe1822f98769c5ac2920e74fc03",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-knight_assets_all_e4ccf12c4a655f31c6e4411517630bde.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-knight_assets_all_e4ccf12c4a655f31c6e4411517630bde.bundle",
+      "bytes": 21557,
+      "sha256": "ae1f0401b93ff0f918aa66a555315d424dceabd231df255d807569c2daceeade",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-lantern_glow_019_assets_all_cee6af70e5e2b51e9f719ee4c9c88533.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-lantern_glow_019_assets_all_cee6af70e5e2b51e9f719ee4c9c88533.bundle",
+      "bytes": 9461,
+      "sha256": "e5bdcdf4a8be496f5d414f1c12f1e5bb009c0a28733dc1546946c2c0a4a70f74",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-lastjudgeanim_assets_all_99103c9e5f318678880b8e3c36de4b45.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-lastjudgeanim_assets_all_99103c9e5f318678880b8e3c36de4b45.bundle",
+      "bytes": 3397,
+      "sha256": "542a82d16eae6506281c5a5fdf7e2f279b1db69156c1cf8490ad020c43ccd99b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-lavahaze(1)_assets_all_f8726fb95e3781a387648029b1c00c94.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-lavahaze(1)_assets_all_f8726fb95e3781a387648029b1c00c94.bundle",
+      "bytes": 9589,
+      "sha256": "704cbbcae3b119ada2ece3cad870b8f222e1684f365543287aa3ef99877c2281",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-npc_assets_all_a4fa06d517093202691ef61fdc5379bb.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-npc_assets_all_a4fa06d517093202691ef61fdc5379bb.bundle",
+      "bytes": 501890,
+      "sha256": "7c0fb5605d9cebddca0205b54dc073c894ac8293f9fa35f83c9335875b50edb6",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-props_assets_all_4d32c5a2554f1011290a2a758b19c15d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-props_assets_all_4d32c5a2554f1011290a2a758b19c15d.bundle",
+      "bytes": 126271488,
+      "sha256": "815480130b07529472ff0ca87c9ea07d5e5b0f98b0a7cb39a4df32c5a3038fe0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-scenery_assets_all_37027abf72cf6b3f86c0e2427a945d68.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-scenery_assets_all_37027abf72cf6b3f86c0e2427a945d68.bundle",
+      "bytes": 20361138,
+      "sha256": "276608384d545e708a544f8cf04e5bdd461a422e6c5b6c838f6b6090ac003913",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-slabcloaksceneanim_assets_all_c7ecc4fedd0e7666ab38f88e6f89a479.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-slabcloaksceneanim_assets_all_c7ecc4fedd0e7666ab38f88e6f89a479.bundle",
+      "bytes": 2925,
+      "sha256": "ebc68ba85da23084b2b77bf8d2dfb66c3a6540833534718d274fc7deeb31bcad",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-spells_assets_all_a41bb0a62c311a0bea85ade283e56684.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-spells_assets_all_a41bb0a62c311a0bea85ade283e56684.bundle",
+      "bytes": 4281,
+      "sha256": "c6ea17d99a4b16cfbd9d688111e4e4af892f9fb5b564606f676b1c35a7a44e0d",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-splash_assets_all_89704674f10e8cbe293eb7b0030f53e8.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-splash_assets_all_89704674f10e8cbe293eb7b0030f53e8.bundle",
+      "bytes": 4682,
+      "sha256": "aa5f738f633cd54676f4f77bd930f768b006a9315f09022c902c549056350866",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-strumstringanim_assets_all_5c781f6fceaca2b9f0d90c64f73555fe.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-strumstringanim_assets_all_5c781f6fceaca2b9f0d90c64f73555fe.bundle",
+      "bytes": 2480,
+      "sha256": "8cdea574707273393a31296bd312a53fcf520991e898118cb6a61504f608b8ac",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-swamptrapanim_assets_all_493d00d299d240e6cca17c82bcee3d66.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-swamptrapanim_assets_all_493d00d299d240e6cca17c82bcee3d66.bundle",
+      "bytes": 2514,
+      "sha256": "4279a5533b7f1a3b7d75eace5a668976cf0e25f79efb459f5c4e021682d2b564",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-ui_assets_all_82181c652fc1cb993360bef69e2c96c7.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-ui_assets_all_82181c652fc1cb993360bef69e2c96c7.bundle",
+      "bytes": 17683458,
+      "sha256": "86031bdb6eed4017134c3d8ebbf6e56200fc4c7ba064cd515708efb3af8934fe",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-animations-weaverwebshotsceneanim_assets_all_5f0d6609c413da1742b8a5399f4f0720.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-animations-weaverwebshotsceneanim_assets_all_5f0d6609c413da1742b8a5399f4f0720.bundle",
+      "bytes": 2494,
+      "sha256": "8daed2fa6b5ab66a37605e99723532f37999c7b5589c166c246036fb1c898541",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-actors_assets_all_6beaf70705677fd216f86ff491a4332c.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-actors_assets_all_6beaf70705677fd216f86ff491a4332c.bundle",
+      "bytes": 3694,
+      "sha256": "8144c2eb64a32649f4b2cfb157da733d02cbe7bd6dc9f28bf762fa7edfcb68ca",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-atmos_assets_all_b008c5fdb92b5563eaaf822ba425dd8d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-atmos_assets_all_b008c5fdb92b5563eaaf822ba425dd8d.bundle",
+      "bytes": 20381291,
+      "sha256": "94fba2460c182392ce33e94153792f81906bd03c0f97c428c2eedfb61c38a160",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-atmoscues_assets_all_555a6d36d8c2af7076dbd02bf0a2eeda.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-atmoscues_assets_all_555a6d36d8c2af7076dbd02bf0a2eeda.bundle",
+      "bytes": 5040,
+      "sha256": "cb3e993a1cc41eb0493bbd8150550f6dc15300927cefcf4233dc528e53530fa6",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractor2d_assets_all_ab0eb4b898256e51ddbf55ce4b046977.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractor2d_assets_all_ab0eb4b898256e51ddbf55ce4b046977.bundle",
+      "bytes": 3246,
+      "sha256": "1e69018fa89b6e0aa46bcf88fbcff13daa6cfc4bbf590f961378c6a369fcc428",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractor2dnoreverb_assets_all_28e5be14762a99c85fe808b6c0cea41c.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractor2dnoreverb_assets_all_28e5be14762a99c85fe808b6c0cea41c.bundle",
+      "bytes": 3253,
+      "sha256": "16172797dcc85292bc5a02843e5e8ee1c89571c5a73b7299ec7f32efcd1045dd",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractor_assets_all_cbd77bc5837d3d267e38b5824330eeba.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractor_assets_all_cbd77bc5837d3d267e38b5824330eeba.bundle",
+      "bytes": 3696,
+      "sha256": "1cccb6cb3cb515fb61099ae7b7c2337f1f314c35df41257141bf7cf233396371",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorar_assets_all_08022b117e789d25b9b6c7e71fe86eb5.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorar_assets_all_08022b117e789d25b9b6c7e71fe86eb5.bundle",
+      "bytes": 3154,
+      "sha256": "81cf84c06a2a157ffff38d53b79fdff1e73a6c7028aa57b461bbc44dbd89f705",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistant_assets_all_e41821fabd970f815a2e79a13f9e1420.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistant_assets_all_e41821fabd970f815a2e79a13f9e1420.bundle",
+      "bytes": 3254,
+      "sha256": "4616361b975134f2bba568cf9f4adbacf94b918218bd53e22fbd50f5500af7a0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistantexplosion_assets_all_ff46bcaf911c1cd806345a9ff52d8ef9.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistantexplosion_assets_all_ff46bcaf911c1cd806345a9ff52d8ef9.bundle",
+      "bytes": 3278,
+      "sha256": "6c8aece76d9f69dcfedd4614400d56f32d4227047fe94fd2c4a726146f28fb6d",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistantv2_assets_all_29f59a5fde1a03c61d17b355726dbb9d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistantv2_assets_all_29f59a5fde1a03c61d17b355726dbb9d.bundle",
+      "bytes": 3702,
+      "sha256": "8d68c6fc646a5dd4abfd9cc030ef6da1c0f904473477f211ec10248d8302da48",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistantv3_assets_all_4c6e86839cca8cea61601652e5d19596.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractordistantv3_assets_all_4c6e86839cca8cea61601652e5d19596.bundle",
+      "bytes": 3687,
+      "sha256": "8aecb59e755d2830e2b23bbe32d0f4471c0febf2c8dce4a33a86725f5afe144f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorinfiniterange_assets_all_ddf4622b7f42780a24712bbd2fe13e2e.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorinfiniterange_assets_all_ddf4622b7f42780a24712bbd2fe13e2e.bundle",
+      "bytes": 3718,
+      "sha256": "a0098c57de407885606452c61ca2a290378eabe0e671292170d3c99fc9cf3d9d",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlavaclose_assets_all_ccbee0a9fe2f03a5f7224b210dd4bc7f.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlavaclose_assets_all_ccbee0a9fe2f03a5f7224b210dd4bc7f.bundle",
+      "bytes": 17484,
+      "sha256": "6350ce7aa6df71a457989d74a5116ab1cae074ffc4366a7e26da69047739c064",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlavafar_assets_all_e7279076601a8a9a3ad13a792b3d3115.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlavafar_assets_all_e7279076601a8a9a3ad13a792b3d3115.bundle",
+      "bytes": 3021,
+      "sha256": "1cd09bc7dfe450125610e6dff61410742feb44eb467b9ebea7c4d35fb4424952",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlong_assets_all_e7d5f6cf4a65d963ca8cd1df2bde5d3a.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlong_assets_all_e7d5f6cf4a65d963ca8cd1df2bde5d3a.bundle",
+      "bytes": 3174,
+      "sha256": "a22c11e252874124daa30c334bbcce9823bebebc8057d528dbba47607551cbf9",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorloop_assets_all_637abfc4f6fd01d01f54d50ce20bc514.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorloop_assets_all_637abfc4f6fd01d01f54d50ce20bc514.bundle",
+      "bytes": 3622,
+      "sha256": "d281186c16443b7851cb093c0bf58005e66c42edc21dac2ab7c9748183720f50",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlowpass_assets_all_165da7260aa837a46be71c5d23fcae26.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorlowpass_assets_all_165da7260aa837a46be71c5d23fcae26.bundle",
+      "bytes": 3264,
+      "sha256": "d93938399fd7bbc2406fcbd324e5f02ec67d79ebef2ed2d5a619f036347af4b5",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractormusic_assets_all_3cc5bd2f2944d3795c55ec85d658fbd7.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractormusic_assets_all_3cc5bd2f2944d3795c55ec85d658fbd7.bundle",
+      "bytes": 3167,
+      "sha256": "aaa63527aafe42545412a1239301d2e7872590c93ec1fcc68469648134699dee",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractornoreverb_assets_all_bc36614aa67c1b5a7a5a368dec7fb252.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractornoreverb_assets_all_bc36614aa67c1b5a7a5a368dec7fb252.bundle",
+      "bytes": 3689,
+      "sha256": "07c9fbc2c1b74b3f5817b2e4c2bb87b6e7bcbee04964f182433d840a060a2207",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorrainspit_assets_all_0d9b3192b7e9902c050409856c4b6305.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorrainspit_assets_all_0d9b3192b7e9902c050409856c4b6305.bundle",
+      "bytes": 3040,
+      "sha256": "59475adfff6184591a9130dd5d56e57e6116eb9038976748aa0aff19a5ae9890",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorshortrange_assets_all_31aa20ef62a84be9e60a8d77666ac3b0.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorshortrange_assets_all_31aa20ef62a84be9e60a8d77666ac3b0.bundle",
+      "bytes": 3187,
+      "sha256": "1fb33040c57ea576e690bf0fbe03306375445fe1d9da1f3540601c781e73e38b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorsimple_assets_all_19bb6629e1e7a600014b43482a96ce90.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorsimple_assets_all_19bb6629e1e7a600014b43482a96ce90.bundle",
+      "bytes": 3253,
+      "sha256": "0e081c5eb044d9df893517c51809ddd6ebf3a80eebe7086daafa6ee640c48ce4",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorveryshortrange_assets_all_d0a8df4243c5acac295040ddb7c5139b.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayeractorveryshortrange_assets_all_d0a8df4243c5acac295040ddb7c5139b.bundle",
+      "bytes": 3176,
+      "sha256": "ceae20eba15c1e1090f09df4b98fd97a6ac463407a3587b7811665a1627ac895",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayergreyroot_assets_all_05d77bd6f3d5dd6b193a606439b6633d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayergreyroot_assets_all_05d77bd6f3d5dd6b193a606439b6633d.bundle",
+      "bytes": 3611,
+      "sha256": "eb49e6ff51ca2219c02b51623afd51a75e30da6b1fb2a873518bbf2b85ba1a9c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayerhangingchain_assets_all_9b55ae0603d9e8be92f5a74b73e3fcdc.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayerhangingchain_assets_all_9b55ae0603d9e8be92f5a74b73e3fcdc.bundle",
+      "bytes": 3815,
+      "sha256": "426882b4f3a4dc4130319575d93c448b5ae2d2ed3fb1aa21a7ef9627ac4fb0fc",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayerhud_assets_all_f009ad35d6b772431b9cffa60a341acb.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayerhud_assets_all_f009ad35d6b772431b9cffa60a341acb.bundle",
+      "bytes": 3236,
+      "sha256": "45fe19e8cb9eae13927a62a198aa9fb0dcc5fddbe22ecdcb9d375acc902acce1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayermusic_assets_all_f8181c0a8708edce9dcefde292688552.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayermusic_assets_all_f8181c0a8708edce9dcefde292688552.bundle",
+      "bytes": 3157,
+      "sha256": "8b96c504171b7c824287d58ada49ae8c5a0c41d0da37d6e53ab8e721d52eaa01",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayernodestroy_assets_all_30aa403751d96c80e206583e8cd93929.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayernodestroy_assets_all_30aa403751d96c80e206583e8cd93929.bundle",
+      "bytes": 2921,
+      "sha256": "67b309ff9e7094dd3d29e6a0284efac19731121a2cbb47a5fd4c381bb50f1a67",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-audioplayerui_assets_all_a77672e5d1ab6ad9c2ca84c150818d4c.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-audioplayerui_assets_all_a77672e5d1ab6ad9c2ca84c150818d4c.bundle",
+      "bytes": 3145,
+      "sha256": "cfade81e7fc5762a1b54c692fef85dd8049ab7f7974e8c76804aee08d3863a83",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-cinematics_assets_all_0e913cdd2d9e2cc715f27d82f5cc397a.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-cinematics_assets_all_0e913cdd2d9e2cc715f27d82f5cc397a.bundle",
+      "bytes": 4679781,
+      "sha256": "6fdacb03a5c202debdfdc52287d5da37c7964ad8dbe3593aa7bdd41fe2205ea0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-damageeffects_assets_all_89b803f722d26942e09132759516d121.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-damageeffects_assets_all_89b803f722d26942e09132759516d121.bundle",
+      "bytes": 3375,
+      "sha256": "49c307734b87108cee216ed5d513fbdd427430bc4cd1b92ff2866ce1ce77adf3",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-diegeticmusic_assets_all_416c70b5bbfc903ea065c4914a1f0d94.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-diegeticmusic_assets_all_416c70b5bbfc903ea065c4914a1f0d94.bundle",
+      "bytes": 3214,
+      "sha256": "8890d624ef14e408dcb4da713abacc48afaa3d33466940021e2b2fe34837e7a4",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-enviroeffects_assets_all_a3282cad5b72281f2a7d83ae3b47ccec.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-enviroeffects_assets_all_a3282cad5b72281f2a7d83ae3b47ccec.bundle",
+      "bytes": 4634,
+      "sha256": "318180b7239c2b2bf530e0382307ce54559baa328ef911bc4272532bb3db4e1e",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-hornetmusic_assets_all_d7258aa531c7adbb862ab1f75c0a4758.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-hornetmusic_assets_all_d7258aa531c7adbb862ab1f75c0a4758.bundle",
+      "bytes": 183736066,
+      "sha256": "a80daea0c68494a8570ed19f065c1b301cf775b710e04f85cde5ed66cab5ee23",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-hornetvoices_assets_all_6253ed781850c4087eb825002e1b63a0.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-hornetvoices_assets_all_6253ed781850c4087eb825002e1b63a0.bundle",
+      "bytes": 113774489,
+      "sha256": "ffaaf55f999573dc51c52e83ae46aada9facd8280f83d0f9940c32e97812ca2d",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-master_assets_all_09f9077c642bfe405e9f3096505b0ccd.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-master_assets_all_09f9077c642bfe405e9f3096505b0ccd.bundle",
+      "bytes": 3353,
+      "sha256": "9fdd545bb282977416dd094bafb65d298acafc01b20b414d7f611db9e5960fd7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-music_assets_all_308ee15d13e8699c40d7ab90bf9ce85a.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-music_assets_all_308ee15d13e8699c40d7ab90bf9ce85a.bundle",
+      "bytes": 7274,
+      "sha256": "08212df975ef4f03b665bfe6687e89068188bafc7f523be1b20df201eb374e8b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-musiccues_assets_all_302263892480ccc1ce1f65412001bb96.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-musiccues_assets_all_302263892480ccc1ce1f65412001bb96.bundle",
+      "bytes": 8466,
+      "sha256": "07b042863e227e970092e355b66bffd0d82b5170bde68105fc0437c5e4f3b8b1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-musiceffects_assets_all_c2ca635076b93f663c25b16e9d8c5b38.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-musiceffects_assets_all_c2ca635076b93f663c25b16e9d8c5b38.bundle",
+      "bytes": 3278,
+      "sha256": "6741fa5ae355a50ff8dc0d7ecd7879b73c5ed742dbf802095f7fdf234721bae3",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-musicgroups_assets_all_999135736e1d686ecd8f83c481ba2d41.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-musicgroups_assets_all_999135736e1d686ecd8f83c481ba2d41.bundle",
+      "bytes": 3126,
+      "sha256": "82659377d9f83c5580528ac4cd394b7726094ec5017845835f2f21d778fb891d",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-musicoptions_assets_all_e65fa09b74b271b2beb4420ef4454106.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-musicoptions_assets_all_e65fa09b74b271b2beb4420ef4454106.bundle",
+      "bytes": 3005,
+      "sha256": "dc0c737dedcca2c1a4d060c80c095fb8ebe40abe3a1e294845a35dd8ff39763b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-needolinmixer_assets_all_a2a086ce954c56cc156dbdebb43c622a.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-needolinmixer_assets_all_a2a086ce954c56cc156dbdebb43c622a.bundle",
+      "bytes": 3258,
+      "sha256": "6f60323b4e4938f6fccd4097a2c2b6528e06104145adfa422f22a47f408d27bd",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-sfx_assets_all_64a9c47145f1a68e9023751b5a4c32dd.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-sfx_assets_all_64a9c47145f1a68e9023751b5a4c32dd.bundle",
+      "bytes": 100095084,
+      "sha256": "d4524a8fe5a9826df0884ade898d810f4453c0c2f2c8c8b341a2f3f645c8b532",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-soundoptions_assets_all_1d20f375d3982549a8c73bf124499400.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-soundoptions_assets_all_1d20f375d3982549a8c73bf124499400.bundle",
+      "bytes": 3227,
+      "sha256": "439774411b2d70026938de3dcf51bde9a2e0c0271062eec90a428b42c7a215e8",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-ui_assets_all_28cd54f2b82e3a73d5c43ca6d6d78031.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-ui_assets_all_28cd54f2b82e3a73d5c43ca6d6d78031.bundle",
+      "bytes": 2921,
+      "sha256": "acd1b9659abb11d362637c00d2d94adb99e43e7ace71093a21279f3fdfcfa116",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-vibrationfiles_assets_all_b6d16adc2f46677d45046b5f3c6aff41.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-vibrationfiles_assets_all_b6d16adc2f46677d45046b5f3c6aff41.bundle",
+      "bytes": 6681274,
+      "sha256": "e8541c55ee5e25f4473c0ec40c901eb6a6745d7d086dd4096389fda12baaa57c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-audio-voices_assets_all_4e4d5ad29d42bd4abdd5eadfce410be2.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-audio-voices_assets_all_4e4d5ad29d42bd4abdd5eadfce410be2.bundle",
+      "bytes": 23923429,
+      "sha256": "b2fefcb0156428531d9d8e61cb84a280d175e28e948fd08f5cb14de88631e31e",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-blackthreadattacks_assets_all_01b37908bb160426595c07cb8691fcbf.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-blackthreadattacks_assets_all_01b37908bb160426595c07cb8691fcbf.bundle",
+      "bytes": 683284,
+      "sha256": "51452bc8d8a2d42ca075c3eeae0505df8d5bed11f88b5158b0491091199d5549",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-camerashake_assets_all_4669c278a541cd943b0807ba19bf6927.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-camerashake_assets_all_4669c278a541cd943b0807ba19bf6927.bundle",
+      "bytes": 6583,
+      "sha256": "b4c414f6224dcace18bf355f16748c9675f3e0a9ab377d6ffd123b3e458cd4c4",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-cinematics_assets_all_5ec2ac5cfb98b69438cb91f6e253bbbc.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-cinematics_assets_all_5ec2ac5cfb98b69438cb91f6e253bbbc.bundle",
+      "bytes": 5182166,
+      "sha256": "4cf1234c6142283479dbb0fe25fa9d62678c4d618f10bca7db4142a8cdf32784",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-collectables_assets_all_164721a10fdc5017656156364b4bfaf3.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-collectables_assets_all_164721a10fdc5017656156364b4bfaf3.bundle",
+      "bytes": 4136735,
+      "sha256": "760b51affa6d427314b607b8ee9774597b81aff2768a5355b9c67dda6baff1a5",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-collections_assets_all_40fc2899a4bf13e2fdf4877fac117bfe.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-collections_assets_all_40fc2899a4bf13e2fdf4877fac117bfe.bundle",
+      "bytes": 349892121,
+      "sha256": "ffea912a277cebd3b20028bbae169bf36f673c7909cead5760d737ad39f4d815",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-costs_assets_all_ae4d5a3eaa4c986051b254268eeaed79.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-costs_assets_all_ae4d5a3eaa4c986051b254268eeaed79.bundle",
+      "bytes": 3557,
+      "sha256": "47b2395dfb85584db11048228ab89b0b08e76c63b9f339790ee8589615a55704",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-damages_assets_all_4d687d8c252c8f823228d9f47bc048a8.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-damages_assets_all_4d687d8c252c8f823228d9f47bc048a8.bundle",
+      "bytes": 3666,
+      "sha256": "6486c5e26c66ea869b6da1f756ba0f86a2f7bcd9344082b1a0e0d7dcfce2f68c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-damagetags_assets_all_e55aed20e5c36224a74e3639fb81fcde.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-damagetags_assets_all_e55aed20e5c36224a74e3639fb81fcde.bundle",
+      "bytes": 42210,
+      "sha256": "3c8fde804bc374d81df59919489a958e63beb23ce081726e1a72a8ce82467241",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-enemyjournal_assets_all_d12b12dd1d6a97ee7f561113b3812aa7.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-enemyjournal_assets_all_d12b12dd1d6a97ee7f561113b3812aa7.bundle",
+      "bytes": 5310343,
+      "sha256": "2e82396c53c74fd214ee78359329c9a4bbcbb71656577c839c7ad9a04bab06e8",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-fonts_assets_all_80af17da7b187150e3e4ec5346115b67.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-fonts_assets_all_80af17da7b187150e3e4ec5346115b67.bundle",
+      "bytes": 53402313,
+      "sha256": "6d36bf0b4fd742e09a29f897db9c4ed16a1a3a37660061d11a8fafed4f38b626",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-gameconfig_assets_all_cb4adc3ff1cf6c2def93131bc4b3f4a2.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-gameconfig_assets_all_cb4adc3ff1cf6c2def93131bc4b3f4a2.bundle",
+      "bytes": 1883,
+      "sha256": "e95ee3f09632d0a031611b0f59b2f1dc473df10c088af5cb13c95ba98533b1ee",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-gaussianblur_assets_all_4c6bd45a5503e497a5e40f49b48a385b.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-gaussianblur_assets_all_4c6bd45a5503e497a5e40f49b48a385b.bundle",
+      "bytes": 26860,
+      "sha256": "0d259d4011f856816693b76ca89ea1636d397528174fdc110250c4a746642967",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-globalsettings_assets_all_391f1dbed10d8c946949ad74723996f8.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-globalsettings_assets_all_391f1dbed10d8c946949ad74723996f8.bundle",
+      "bytes": 1097991,
+      "sha256": "e1a6d403beb79f284777793b7727c2eba5c6f01920aa68f1ac259355acad9b6a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-guiblendmodes_assets_all_02cac031f97c407dfb7c4d1a8df14c75.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-guiblendmodes_assets_all_02cac031f97c407dfb7c4d1a8df14c75.bundle",
+      "bytes": 133520,
+      "sha256": "b20631959bbe13461dca71bede1b3638e2d58b31e54eee2c5b60db512962d47d",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-herobounceconfigs_assets_all_04923121177f6509b47f70f0127506bd.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-herobounceconfigs_assets_all_04923121177f6509b47f70f0127506bd.bundle",
+      "bytes": 1479,
+      "sha256": "13fe3d2070fcf058cede1dd05953c90fe1838878e1bcf4d0ab5489c052fe60f5",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-herocontrollerconfigs_assets_all_66c446a22569b91da44a3f89c4a9acf7.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-herocontrollerconfigs_assets_all_66c446a22569b91da44a3f89c4a9acf7.bundle",
+      "bytes": 3580,
+      "sha256": "b706aa0293ea7a3049fdc4b8bcd0e0876e7aef971e346335551004df1e8b1394",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-localisedtextcollections_assets_all_8e84fb91d95afb23ef795a91c0ee69f4.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-localisedtextcollections_assets_all_8e84fb91d95afb23ef795a91c0ee69f4.bundle",
+      "bytes": 17488,
+      "sha256": "ccfb5af867d88aae4b3da52148f210282ccf842cba1906b4609df212f6a6825c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-materials_assets_all_92c637eda8baa06d25778cd38e39819a.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-materials_assets_all_92c637eda8baa06d25778cd38e39819a.bundle",
+      "bytes": 207965,
+      "sha256": "321a89814a36402d0b0e138363acb79022e53248f631f245a96bf6d43710acae",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-models_assets_all_342f75ced4209b4467b39192ad16851e.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-models_assets_all_342f75ced4209b4467b39192ad16851e.bundle",
+      "bytes": 97216,
+      "sha256": "530c0bbc97cafa10e34f8cf3b0b9d611bf89ed3d9cbd4f37adfda61c7aa4be0a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-pieces_assets_all_1266ff9ae9e61f5a30431fe007d76c01.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-pieces_assets_all_1266ff9ae9e61f5a30431fe007d76c01.bundle",
+      "bytes": 10657,
+      "sha256": "2518b7a668782326e95cde23cd75e1c1b60469381c576ff0da4d138e59e766fc",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-playmaker_assets_all_e0c7184f1121cb0c1fccdbbb615305d6.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-playmaker_assets_all_e0c7184f1121cb0c1fccdbbb615305d6.bundle",
+      "bytes": 915409,
+      "sha256": "20e75f7a3af0f76abb64a777ef2ea587020a1c7ac8af266025e789f397f1a69a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-prefabs_assets_all_b19c0cf6b825f4cf18264a6c8f5765a6.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-prefabs_assets_all_b19c0cf6b825f4cf18264a6c8f5765a6.bundle",
+      "bytes": 148446836,
+      "sha256": "a1a470aae3824c2efd37d4dca64f0b9b5e7610ceb78f603db4167cdea4abcf46",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-profiles_assets_all_58793a2cabbdbfc5e03dc9cd96445894.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-profiles_assets_all_58793a2cabbdbfc5e03dc9cd96445894.bundle",
+      "bytes": 10602150,
+      "sha256": "8adaf355ac79c2b685ba188b115d84036889fccbe86296c54fdd921ff3c13700",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-questsystem_assets_all_6264aee2ad1a82c13f9fc282d471b567.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-questsystem_assets_all_6264aee2ad1a82c13f9fc282d471b567.bundle",
+      "bytes": 4459909,
+      "sha256": "602be026b8ca1f1ccee178ad9cc2588585ad2c2dda88fc8dd2b93a406b5e1086",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-referencesdata_assets_all_7ba105c61085585ed53607d8abe37708.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-referencesdata_assets_all_7ba105c61085585ed53607d8abe37708.bundle",
+      "bytes": 1592,
+      "sha256": "4a818229e52a94a0d0a656fc365ccb89ac3e436ccd0ba6ff4be509ecbff4c405",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenedefaultsettings_assets_all_022c458fc9e51cfee03ee4f87fea7d9d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenedefaultsettings_assets_all_022c458fc9e51cfee03ee4f87fea7d9d.bundle",
+      "bytes": 7774,
+      "sha256": "764dac1ebeb852d3cb5917d26d9bfc72ea7207d9e92d4f155fad60cdf6279f33",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_a_scenes_all_e685c723a16ab0a9c847849da059ce0d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_a_scenes_all_e685c723a16ab0a9c847849da059ce0d.bundle",
+      "bytes": 27899,
+      "sha256": "1bd14828ee721a0e2d9dffc8739283ea649904016f005f5c6bd35e24d16f9818",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_b_scenes_all_69a36ef411962c57762f562ef4b01f5f.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_b_scenes_all_69a36ef411962c57762f562ef4b01f5f.bundle",
+      "bytes": 27898,
+      "sha256": "2f104f173a5f74b4f78cdeeb195b20ed3f7957754f469a3b8ac819ead66d07f5",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_c_scenes_all_75734bf59eaedd8d086efb2642f8bcc7.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_c_scenes_all_75734bf59eaedd8d086efb2642f8bcc7.bundle",
+      "bytes": 28441,
+      "sha256": "805ba0f5666aa43f8ca577bab9a7a4338885e060770672be15e15f287d003cfc",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_d_scenes_all_040bfeace1995a15a50072b50b87f12b.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_d_scenes_all_040bfeace1995a15a50072b50b87f12b.bundle",
+      "bytes": 28438,
+      "sha256": "88f9ba0f9305ed92b65b6678b4c5b299d7e702e2daf42146d77cf9897c09cc3b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_e_scenes_all_fae995b13cff25eb152f41d0e2613c92.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_ending_e_scenes_all_fae995b13cff25eb152f41d0e2613c92.bundle",
+      "bytes": 28159,
+      "sha256": "86c7bc3a357669afdcdbd96f300491b5894610e1684916b2b3d1231a4b54e906",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_mrmushroom_scenes_all_d56be6b9da3bc45db48c51ceaedf789f.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_mrmushroom_scenes_all_d56be6b9da3bc45db48c51ceaedf789f.bundle",
+      "bytes": 35341,
+      "sha256": "e2bc33e0930d7a4d98a1518aa5a67d8848097b2f76d19395582b69ac7140309f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_stag_travel_scenes_all_d41e437d3e34e4f46d419594a5f8f1f1.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-cinematic_stag_travel_scenes_all_d41e437d3e34e4f46d419594a5f8f1f1.bundle",
+      "bytes": 26827,
+      "sha256": "4a181ba56c92b7c33623ba855768b738a11534d7e0254099f226d68198e87378",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-data_scenes_all_e99efa77f427e9bdc3354e8b2058a193.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-data_scenes_all_e99efa77f427e9bdc3354e8b2058a193.bundle",
+      "bytes": 382799,
+      "sha256": "2ba20d9d5138d4da9e9a69c6ad3f142b9350d51f79749800e8555f93711547ac",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-end_credits_scenes_all_7613af7c012a7522d0b1f67a1dc19186.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-end_credits_scenes_all_7613af7c012a7522d0b1f67a1dc19186.bundle",
+      "bytes": 3509733,
+      "sha256": "d72112833d99a80b208b07ae4cf0c31c5cc2f46083e953db0f9b36f37cffa1b1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-end_game_completion_scenes_all_ba4cbe36f648b5d111e7626c5300e5a4.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-end_game_completion_scenes_all_ba4cbe36f648b5d111e7626c5300e5a4.bundle",
+      "bytes": 5762925,
+      "sha256": "380791ab3f22ebf6c5298d934d601941adb05565bf2042856945c571f28a6d16",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-hornet_assets_all_833628945b32d14c5d8e5ee84b9878ae.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-hornet_assets_all_833628945b32d14c5d8e5ee84b9878ae.bundle",
+      "bytes": 1371,
+      "sha256": "ca911fc6a0fa47f9ddb5f414b9ac60715d3fdf82f7b0eb0364c0925af4b75364",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-hornet_scenes_all_c907e217c56bc36e9412cc713b6511b0.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-hornet_scenes_all_c907e217c56bc36e9412cc713b6511b0.bundle",
+      "bytes": 506548830,
+      "sha256": "b096bae69c53060f05f2876fe7f2fbdb2b66d5be079e6fe8293983f204d9ad10",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-menu_credits_scenes_all_75e1464ee8e357f6817b35a3a82b9fe7.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-menu_credits_scenes_all_75e1464ee8e357f6817b35a3a82b9fe7.bundle",
+      "bytes": 2695276,
+      "sha256": "0a0e695fc786246a2881dd0d548a1ada63556b811bdcae656f750cf0ce4882d1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-menu_title_scenes_all_ca92c585bc287234740cb53ded3c68d5.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-menu_title_scenes_all_ca92c585bc287234740cb53ded3c68d5.bundle",
+      "bytes": 15163822,
+      "sha256": "1ff94dc5facd2c8dbe06752ad0c0f49b0347e4df7b31a16ea0de0f5ea3ad6cc0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-opening_sequence_act3_scenes_all_7242fe69660fc7a7770d736ab03f1e20.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-opening_sequence_act3_scenes_all_7242fe69660fc7a7770d736ab03f1e20.bundle",
+      "bytes": 338897,
+      "sha256": "0a1424dfcc8dc054f8da8e0d9cf72e738d80d0cd44793582e102cc39ce8fb2da",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-opening_sequence_scenes_all_fa763d026862d5c112efe8708ed49c0e.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-opening_sequence_scenes_all_fa763d026862d5c112efe8708ed49c0e.bundle",
+      "bytes": 373628,
+      "sha256": "c06f68c31fbb19060b09eeece21054dbc4f91032bfff160938de2589336b05f7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-pre_menu_intro_scenes_all_870225921eec03aca3b8fca2e29cbb91.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-pre_menu_intro_scenes_all_870225921eec03aca3b8fca2e29cbb91.bundle",
+      "bytes": 666115,
+      "sha256": "ac4a20300c48bde6c23c0c2a21d558987a987ce7993fa5d6b0780b0549d5311f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-scenes-quit_to_menu_scenes_all_9cf00cf27c634bfe32bc828cf591e447.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-scenes-quit_to_menu_scenes_all_9cf00cf27c634bfe32bc828cf591e447.bundle",
+      "bytes": 53401,
+      "sha256": "a95d60fbccd9118fff84ea86d1d87e31ee81cb00bf505572870b1d22ac8a7b2f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-shaders_assets_all_01f01a90d882dbd88b2fd800b3dac350.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-shaders_assets_all_01f01a90d882dbd88b2fd800b3dac350.bundle",
+      "bytes": 169417,
+      "sha256": "5107855c1b9bfbafc76e574d5dbfe8dd3b3136585890c27a49b797902042b34c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-shareddependencies_assets_all_1b4a40eae77237d094d06bd7daa8e0a8.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-shareddependencies_assets_all_1b4a40eae77237d094d06bd7daa8e0a8.bundle",
+      "bytes": 2284665,
+      "sha256": "4cbdb17304e3e8433267070bf7fac8512048c158e9994243e6aa2b1e3de3e601",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-shopitems_assets_all_4057aaef13eb4a920df7ae6c7f76ba63.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-shopitems_assets_all_4057aaef13eb4a920df7ae6c7f76ba63.bundle",
+      "bytes": 3040512,
+      "sha256": "4ee750586f025108b535bd313a4e01e5b2ed90d948d2fe4c57fd79056c7ba60a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-spawnqueuegroups_assets_all_de52165f1dad9763628e98bd4c4a7cfd.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-spawnqueuegroups_assets_all_de52165f1dad9763628e98bd4c4a7cfd.bundle",
+      "bytes": 1441,
+      "sha256": "2f19d0c4486b1baa8ff71f7961eecd056e0414765713fb85ae009689a19f166f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-anticring_assets_all_18a78b9f68eca3c989a850b1fece1cbb.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-anticring_assets_all_18a78b9f68eca3c989a850b1fece1cbb.bundle",
+      "bytes": 9671,
+      "sha256": "84a171c08d69cd2f519456c4ac9e6fe8dcf00b67608cb8f6533bd55d995d1694",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-bosses_assets_all_6758203e917186282398a265e2906eda.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-bosses_assets_all_6758203e917186282398a265e2906eda.bundle",
+      "bytes": 374465,
+      "sha256": "b80eb3ebac30b9b7f1b0d761885accdcd01a4f7a3d81be14492e9e670987c66f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-effects_assets_all_2e7bed7c909427b371b79d647bf138ee.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-effects_assets_all_2e7bed7c909427b371b79d647bf138ee.bundle",
+      "bytes": 23619876,
+      "sha256": "5389ed5824e04352728e00e370f1b17023fbdd85649051e323ff6deb2780fadf",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-enemies_assets_all_e4dedf52217f86b08f1f8b186c85386d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-enemies_assets_all_e4dedf52217f86b08f1f8b186c85386d.bundle",
+      "bytes": 14676350,
+      "sha256": "a9be09e2613475937faab05f0cac2d5ab7c3346c2a8667b8503b64201fcf0b43",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-gods_glory_assets_all_d3588e86f471f06ca251363b75f59153.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-gods_glory_assets_all_d3588e86f471f06ca251363b75f59153.bundle",
+      "bytes": 1163114,
+      "sha256": "59e2b923b42f32a53cb1cc1ac85465d6c977e76b020e764a73fa6a52819e5546",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-grimm_assets_all_d7118c24f94f77b4a695a9618c46ad0f.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-grimm_assets_all_d7118c24f94f77b4a695a9618c46ad0f.bundle",
+      "bytes": 8550480,
+      "sha256": "e04c6fcf1d7a9fc6623d23441418cd81b40f0e505a8e9a1572ba521d0782c508",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-hero_assets_all_038a432da5e4c2c15b9327d215fd7f32.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-hero_assets_all_038a432da5e4c2c15b9327d215fd7f32.bundle",
+      "bytes": 40027523,
+      "sha256": "c021b9824e30bb1f1f81faafb43211961aebd82f19ac026fa44e140c2d081e4f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-hornet_bosses_assets_all_4e40e4fa5157ac9fa9cbb2b12d9205fd.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-hornet_bosses_assets_all_4e40e4fa5157ac9fa9cbb2b12d9205fd.bundle",
+      "bytes": 39051317,
+      "sha256": "37ed3cf874ce827493c18f680c25fac8ed9caf8f828c25ef73040b7b91ab52e1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-hornet_enemies_assets_all_1dc5e3e9aee3b4d2599cfacc771aa715.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-hornet_enemies_assets_all_1dc5e3e9aee3b4d2599cfacc771aa715.bundle",
+      "bytes": 25741201,
+      "sha256": "ad23f4e9169e4679d17a8811bd1185831499b9efa576d3e3871166c84ac89676",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-hornet_npcs_assets_all_59fe4eed96b3685b2dc84ff0fae78b03.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-hornet_npcs_assets_all_59fe4eed96b3685b2dc84ff0fae78b03.bundle",
+      "bytes": 14359021,
+      "sha256": "ca9a12fa8b2654ee03bdbbd07d70c7536ea8bf85a6d375c341b1d1b49b9dafdb",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-items_assets_all_012389af2fed7dc0eba725e4ac4e4e99.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-items_assets_all_012389af2fed7dc0eba725e4ac4e4e99.bundle",
+      "bytes": 9685812,
+      "sha256": "0309a95e3535f9da484a4d8b9c4b536598194b0872656c1e0c68dd8e7904cecf",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-leveltiles_assets_all_ab784955dcb34a1519ef35998272dd3f.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-leveltiles_assets_all_ab784955dcb34a1519ef35998272dd3f.bundle",
+      "bytes": 4825,
+      "sha256": "b77a91dc0196aa7038033cb52fa342805a70732345123235e28877cf8cd73d53",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-masks_assets_all_ee221219d3e5897142ba21b5be0ab368.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-masks_assets_all_ee221219d3e5897142ba21b5be0ab368.bundle",
+      "bytes": 32713,
+      "sha256": "5e73c0b52d0e7db7c5a873f75c54a43976ef63cba7d7e15c1fd0260b60af0804",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-npc_assets_all_f15beff042cc66278f7ee200606c031b.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-npc_assets_all_f15beff042cc66278f7ee200606c031b.bundle",
+      "bytes": 8534762,
+      "sha256": "bf0c5e294792daaafa0da2ba51ffe488d93809227ac23c4483490193d71b2156",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-props_assets_all_669c1102651f13f73c4698419c921209.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-props_assets_all_669c1102651f13f73c4698419c921209.bundle",
+      "bytes": 8842541,
+      "sha256": "27837df7d4c85d7ef2b1e1c593040d1ef028898f08769d8c1aa8911c5328f752",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-scenery_assets_all_39cc8fd6577083e676edf1e1a61fcaa9.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-scenery_assets_all_39cc8fd6577083e676edf1e1a61fcaa9.bundle",
+      "bytes": 200750305,
+      "sha256": "ac9d013cf1176833c46cead463aec2576a1c9546765670b7903e4261bffae9d9",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-system_assets_all_b289654ecc7bb948be8a67f932c7ce76.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-system_assets_all_b289654ecc7bb948be8a67f932c7ce76.bundle",
+      "bytes": 10136,
+      "sha256": "cb5862cb03ff44919a44fbfbbf77667a5ae2ce20fb8976c6c9ebd3534e7d250f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-sprites-ui_assets_all_f9a8ef56ecdd0a4b95785438aefb0b1a.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-sprites-ui_assets_all_f9a8ef56ecdd0a4b95785438aefb0b1a.bundle",
+      "bytes": 17387564,
+      "sha256": "0b32ea6ec3b380cbb53bb55735a6a53160a366bb7e98f66a1481629e7ee4507c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-standardassets_assets_all_4f4404738e3213293cd7da99c3371366.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-standardassets_assets_all_4f4404738e3213293cd7da99c3371366.bundle",
+      "bytes": 64991,
+      "sha256": "a749eca70de14c9c0089eb3e294236a4d5373ef21cb4604e272c4e581e5c99fa",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-textmeshpro_assets_all_474d7a6021b1ec0c9fdb2682bf1595d1.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-textmeshpro_assets_all_474d7a6021b1ec0c9fdb2682bf1595d1.bundle",
+      "bytes": 799910,
+      "sha256": "e27062263682ac5355ccbd57e5f8b6613647cdfe3ff2146174c09bfc1aec0dc0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-textures_assets_all_c8a6ced170b93590a8bdb1068566d09d.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-textures_assets_all_c8a6ced170b93590a8bdb1068566d09d.bundle",
+      "bytes": 18213169,
+      "sha256": "fd3f864a63ed05e03eebefde4346a44882dea56cb6c080be56ad3cb685633fbf",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-tilemapdata_assets_all_ed498d76f233cf7607e0dc3487cf1745.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-tilemapdata_assets_all_ed498d76f233cf7607e0dc3487cf1745.bundle",
+      "bytes": 2216,
+      "sha256": "46909515bf2aaf349d899386156cbf1414e541f1041426d979eb7f84c0e236ec",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-timers_assets_all_83a4ec3d13d344c7b3213cf9f49c0a5f.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-timers_assets_all_83a4ec3d13d344c7b3213cf9f49c0a5f.bundle",
+      "bytes": 1567,
+      "sha256": "3040278b094381ebda78aa2a3c6386386aea69b0042b394a2398101364bfa835",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/WebGL/packed-tools_assets_all_d5ccb183d114f6c253453d27ba0d56ca.bundle",
+      "url": "StreamingAssets/aa/WebGL/packed-tools_assets_all_d5ccb183d114f6c253453d27ba0d56ca.bundle",
+      "bytes": 6757396,
+      "sha256": "071b635510871910940c4b3a6b0ced3bd15f9990b84caa0acdc0eae91b445ded",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/catalog.bin",
+      "url": "StreamingAssets/aa/catalog.bin",
+      "bytes": 4849456,
+      "sha256": "2ec1cf8d0759d5f073659d1ed5f8677001e6b800382f92a6e2e183e404c11b45",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/catalog.hash",
+      "url": "StreamingAssets/aa/catalog.hash",
+      "bytes": 32,
+      "sha256": "b03d4df97b5400899e51222ae89871b33d9a36c3423a1d0a37d62cff59624239",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "StreamingAssets/aa/settings.json",
+      "url": "StreamingAssets/aa/settings.json",
+      "bytes": 850,
+      "sha256": "f100b4c367fa6ffdfa0fde8685019cb0c7c6429eba1b155cb17bbbb19b05d90a",
+      "mime": "application/json"
+    }
+  ]
+}

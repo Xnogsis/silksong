@@ -1,0 +1,528 @@
+<!DOCTYPE html><html lang="en-us"><head><base href="./"><meta charset="utf-8"><title>&#8203;</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E"><link rel="stylesheet" href="TemplateData/style.css"><script src="crashtrack.js"></script><script src="anim-trace.js"></script><script src="save-tools.js"></script><script src="save-ui.js"></script><script src="ss-save-autocopy.js"></script><script src="offline-core.js"></script><script>
+
+(function () {
+  try {
+    if (navigator.onLine === false) {
+      return;
+    }
+    if (window.SSOfflineCore && window.SSOfflineCore.schemaVersion === 2) {
+      try {
+        sessionStorage.removeItem("ss-zombie-healed-v2");
+      } catch (_0x2c4c86) {}
+      return;
+    }
+    if (sessionStorage.getItem("ss-zombie-healed-v2") === "1") {
+      return;
+    }
+    sessionStorage.setItem("ss-zombie-healed-v2", "1");
+    window.__ssZombieCohortHealing = async function () {
+      let _0x2b25c1 = false;
+      try {
+        const _0xd30c42 = typeof AbortController === "function" ? new AbortController() : null;
+        const _0x1d6886 = _0xd30c42 ? setTimeout(() => {
+          try {
+            _0xd30c42.abort();
+          } catch (_0x5bec7c) {}
+        }, 4000) : null;
+        try {
+          const _0x5b6bbf = await fetch("offline-core.js", {
+            cache: "no-store",
+            credentials: "same-origin",
+            headers: {
+              "X-SS-Offline-Bypass": "1"
+            },
+            signal: _0xd30c42 ? _0xd30c42.signal : undefined
+          });
+          _0x2b25c1 = Boolean(_0x5b6bbf && _0x5b6bbf.status === 200);
+          if (_0x5b6bbf && _0x5b6bbf.body) {
+            await _0x5b6bbf.body.cancel().catch(() => {});
+          }
+        } finally {
+          if (_0x1d6886) {
+            clearTimeout(_0x1d6886);
+          }
+        }
+      } catch (_0x3509e7) {}
+      if (!_0x2b25c1) {
+        try {
+          sessionStorage.removeItem("ss-zombie-healed-v2");
+        } catch (_0x3f0289) {}
+        return;
+      }
+      try {
+        if (window.caches) {
+          const _0x2a18f5 = await caches.keys();
+          for (const _0x90fb92 of _0x2a18f5) {
+            if (_0x90fb92 === "ss-offline-meta" || /^ss-offline-[a-f0-9]+$/i.test(_0x90fb92)) {
+              await caches.delete(_0x90fb92).catch(() => {});
+            } else if (_0x90fb92 === "ss-offline-content-v1") {
+              const _0x6645d6 = await caches.open(_0x90fb92);
+              for (const _0x37989e of await _0x6645d6.keys()) {
+                const _0x45949f = await _0x6645d6.match(_0x37989e, {
+                  ignoreVary: true
+                });
+                if (!_0x45949f || _0x45949f.headers.get("X-SS-Offline-Verified") !== "sha256-v1") {
+                  await _0x6645d6.delete(_0x37989e).catch(() => {});
+                } else if (_0x45949f.body && !_0x45949f.body.locked) {
+                  await _0x45949f.body.cancel().catch(() => {});
+                }
+              }
+            }
+          }
+        }
+        if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+          for (const _0x59f10a of await navigator.serviceWorker.getRegistrations()) {
+            await _0x59f10a.update().catch(() => {});
+          }
+        }
+      } catch (_0xefe0c) {}
+      window.location.reload();
+      return new Promise(() => {});
+    }();
+  } catch (_0x51b3c7) {}
+})();
+</script><script src="offline.js"></script><script src="pause-on-blur.js"></script></head><body><div id="unity-container"><canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas><div id="ss-boot-screen" role="status" aria-live="polite"><div id="unity-loading-bar"><progress id="ss-boot-progress" class="ss-progress-ring" max="100" value="0" aria-label="Loading progress" aria-valuetext="0%"></progress><span id="ss-boot-pct" aria-hidden="true">0%</span><div id="unity-progress-bar-empty"><div id="unity-progress-bar-full"></div></div></div><div id="loading-text">Loading engine…</div><div id="ss-boot-detail">initializing</div><a id="ss-boot-star" href="https://github.com/30nnguyen/silksong-webport" target="_blank" rel="noopener noreferrer">★ star 30nnguyen/silksong-webport on github</a></div><div id="unity-warning"></div></div><script>
+
+const RENDER_SCALE = 1;
+(function () {
+  let _0x61dfc9 = RENDER_SCALE;
+  let _0x2a9c81 = "default";
+  try {
+    const _0x1187e9 = parseFloat(localStorage.getItem("ss_render_scale") || "");
+    if (Number.isFinite(_0x1187e9) && _0x1187e9 >= 0.5 && _0x1187e9 <= 2) {
+      _0x61dfc9 = _0x1187e9;
+      _0x2a9c81 = "saved";
+    }
+  } catch (_0x190472) {}
+  try {
+    const _0x59d608 = parseFloat(new URLSearchParams(window.location.search).get("renderscale"));
+    if (Number.isFinite(_0x59d608) && _0x59d608 >= 0.5 && _0x59d608 <= 2) {
+      _0x61dfc9 = _0x59d608;
+      _0x2a9c81 = "query";
+    }
+  } catch (_0x1c9eb3) {}
+  _0x61dfc9 = Math.max(0.5, _0x61dfc9);
+  const _0x17b7dd = window.devicePixelRatio || 1;
+  const _0x30bdc8 = Math.max(0.5, Math.min(_0x17b7dd, _0x61dfc9));
+  window.__ssAppliedRenderScale = _0x61dfc9;
+  window.__ssRenderScaleSource = _0x2a9c81;
+  try {
+    Object.defineProperty(window, "devicePixelRatio", {
+      get: () => _0x30bdc8,
+      configurable: true
+    });
+  } catch (_0x269119) {
+    window.devicePixelRatio = _0x30bdc8;
+  }
+  console.log("[perf] devicePixelRatio " + _0x17b7dd + " -> " + _0x30bdc8 + " (RENDER_SCALE=" + _0x61dfc9 + ", source=" + _0x2a9c81 + ")");
+})();
+(function () {
+  const _0x3f66a5 = document.getElementById("ss-boot-screen");
+  const _0x356426 = document.getElementById("ss-boot-progress");
+  const _0x1e4a3c = document.getElementById("ss-boot-pct");
+  const _0x51ddf7 = document.getElementById("loading-text");
+  const _0x403d21 = document.getElementById("ss-boot-detail");
+  const _0x1fa4b5 = document.getElementById("unity-progress-bar-full");
+  let _0x31d9e2 = "boot";
+  let _0x547faf = 0;
+  let _0x5303b5 = 0;
+  let _0xa17158 = 0;
+  let _0x7ca8c6 = false;
+  let _0x286ac9 = 24;
+  let _0x5e60da = false;
+  let _0xe96ec7 = 0;
+  let _0x40e22e = 0;
+  let _0x2e63e0 = 0;
+  let _0x3b8d56 = null;
+  let _0x106bc1 = 0;
+  let _0x54649e = 0;
+  let _0x1a10bc = performance.now();
+  const _0x12d1d2 = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  function _0x302ec0(_0x1ed113, _0x4b59f0) {
+    if (_0x51ddf7 && _0x1ed113 !== undefined) {
+      _0x51ddf7.textContent = _0x1ed113;
+    }
+    if (_0x403d21 && _0x4b59f0 !== undefined) {
+      _0x403d21.textContent = _0x4b59f0;
+    }
+  }
+  function _0x56e0e4(_0x565afb) {
+    const _0x5e2027 = Math.min(100, Math.max(0, Number(_0x565afb) || 0));
+    const _0x43d4eb = Math.round(_0x5e2027);
+    if (_0x356426) {
+      _0x356426.value = _0x5e2027;
+      _0x356426.setAttribute("aria-valuetext", _0x43d4eb + "%");
+      _0x356426.style.setProperty("--_ring-val", _0x5e2027.toFixed(2));
+      _0x356426.style.setProperty("--progress-value", _0x5e2027.toFixed(2));
+    }
+    if (_0x1fa4b5) {
+      _0x1fa4b5.style.width = _0x5e2027.toFixed(1) + "%";
+    }
+    if (_0x1e4a3c) {
+      _0x1e4a3c.textContent = _0x43d4eb + "%";
+    }
+  }
+  function _0x5f23fc(_0x27db55, _0x4f07bc) {
+    const _0x280cfc = _0x4f07bc !== undefined ? _0x4f07bc : 100;
+    const _0x23a97d = Math.min(_0x280cfc, Math.max(0, Number(_0x27db55) || 0));
+    if (_0x23a97d > _0x547faf) {
+      _0x547faf = _0x23a97d;
+    }
+  }
+  function _0x359cbd(_0x4d1c9b) {
+    const _0x5607fd = ++_0x106bc1;
+    let _0x466087 = _0x4d1c9b || 2;
+    function _0x2e88c3() {
+      if (_0x5607fd !== _0x106bc1) {
+        return;
+      }
+      if (--_0x466087 > 0) {
+        requestAnimationFrame(_0x2e88c3);
+        return;
+      }
+      if (_0x3f66a5) {
+        _0x3f66a5.classList.add("ss-boot-hidden");
+      }
+    }
+    requestAnimationFrame(_0x2e88c3);
+  }
+  function _0x59fba6() {
+    if (_0x54649e || _0x31d9e2 === "done" || _0x31d9e2 === "intro") {
+      return;
+    }
+    _0x1a10bc = performance.now();
+    _0x54649e = requestAnimationFrame(_0x2098e3);
+  }
+  function _0x2098e3(_0x134029) {
+    _0x54649e = 0;
+    if (_0x31d9e2 === "done" || _0x31d9e2 === "intro") {
+      return;
+    }
+    const _0x5df4bd = Math.min(0.05, Math.max(0.001, (_0x134029 - _0x1a10bc) / 1000));
+    _0x1a10bc = _0x134029;
+    if (_0x31d9e2 === "boot" && _0x7ca8c6 && _0x547faf < 29) {
+      const _0x531bdf = (29 - _0x547faf) * 0.22;
+      _0x547faf = Math.min(29, _0x547faf + _0x531bdf * _0x5df4bd);
+    } else if (_0x31d9e2 === "premenu" && _0x547faf < 97.5) {
+      const _0x1cba01 = _0x547faf < 78 ? 0.65 : (97.5 - _0x547faf) * 0.085;
+      _0x547faf = Math.min(97.5, _0x547faf + _0x1cba01 * _0x5df4bd);
+    } else if (_0x31d9e2 === "intro_wait" && _0x547faf < 98) {
+      _0x547faf = Math.min(98, _0x547faf + (98 - _0x547faf) * 0.25 * _0x5df4bd);
+    } else if (_0x31d9e2 === "menuload") {
+      if (_0x5e60da) {
+        if (_0x547faf < 97) {
+          const _0x15e4ac = (97 - _0x547faf) * 0.24;
+          _0x547faf = Math.min(97, _0x547faf + _0x15e4ac * _0x5df4bd);
+        }
+      } else if (_0x547faf < 99) {
+        const _0x4c8195 = (99 - _0x547faf) * 0.22;
+        _0x547faf = Math.min(99, _0x547faf + _0x4c8195 * _0x5df4bd);
+      }
+    }
+    const _0x4871b8 = _0x547faf - _0x5303b5;
+    if (_0x4871b8 > 0.01) {
+      if (_0x31d9e2 === "finishing" || _0x31d9e2 === "intro_finish") {
+        const _0x2dbe8a = _0x12d1d2 ? 300 : Math.min(95, Math.max(48, _0x4871b8 * 5.5));
+        _0x5303b5 = Math.min(_0x547faf, _0x5303b5 + _0x2dbe8a * _0x5df4bd);
+      } else {
+        const _0x9dc299 = _0x12d1d2 ? 120 : Math.min(26, Math.max(7, _0x4871b8 * 2));
+        _0x5303b5 = Math.min(_0x547faf, _0x5303b5 + _0x9dc299 * _0x5df4bd);
+      }
+    }
+    _0x56e0e4(_0x5303b5);
+    if (_0x31d9e2 === "intro_finish" && _0x5303b5 >= 99.6) {
+      _0x5303b5 = 100;
+      _0x56e0e4(100);
+      _0x31d9e2 = "intro";
+      _0x359cbd(2);
+      return;
+    }
+    if (_0x31d9e2 === "finishing" && _0x5303b5 >= 99.6) {
+      _0x5303b5 = 100;
+      _0x56e0e4(100);
+      _0x31d9e2 = "done";
+      _0x359cbd(2);
+      return;
+    }
+    _0x54649e = requestAnimationFrame(_0x2098e3);
+  }
+  function _0x80b03c(_0x12aec2, _0xa90c56, _0x217c85) {
+    _0x106bc1++;
+    if (_0x3f66a5) {
+      _0x3f66a5.classList.remove("ss-boot-hidden");
+    }
+    _0x5303b5 = Math.max(0, _0x217c85 || 0);
+    _0x547faf = Math.max(_0x5303b5, _0x217c85 || 0);
+    _0x302ec0(_0x12aec2, _0xa90c56);
+    _0x56e0e4(_0x5303b5);
+    _0x59fba6();
+  }
+  window.__ssUpdateBootUI = function (_0x50fa89, _0x5dd73e) {
+    if (_0x31d9e2 !== "boot") {
+      return;
+    }
+    if (_0x50fa89 !== undefined) {
+      const _0x20b0b4 = Math.min(4, Math.max(0, Number(_0x50fa89) / 15 * 4));
+      _0x5f23fc(_0x20b0b4, 4);
+    }
+    if (_0x5dd73e !== undefined) {
+      _0x302ec0(_0x5dd73e, "verifying shell");
+    }
+    _0x59fba6();
+  };
+  const _0x354e00 = window.fetch;
+  if (typeof _0x354e00 === "function") {
+    window.fetch = function (_0x10ff90, _0x68d526) {
+      const _0xe8771 = typeof _0x10ff90 === "string" ? _0x10ff90 : _0x10ff90 && _0x10ff90.url || "";
+      const _0x1f5678 = _0x354e00.apply(this, arguments);
+      if ((_0x31d9e2 === "premenu" || _0x31d9e2 === "menuload") && /StreamingAssets\/aa\//i.test(_0xe8771)) {
+        _0x1f5678.then(function (_0x53b4d5) {
+          try {
+            if (!_0x53b4d5 || !_0x53b4d5.ok || !_0x53b4d5.headers) {
+              return;
+            }
+            const _0x51f521 = parseInt(_0x53b4d5.headers.get("content-length") || "0", 10);
+            if (!(_0x51f521 > 0)) {
+              return;
+            }
+            _0xe96ec7 += _0x51f521;
+            if (_0x31d9e2 === "premenu") {
+              const _0x368ac6 = _0xe96ec7 - _0x40e22e;
+              const _0x43336c = Math.min(1, _0x368ac6 / 1971322880);
+              _0x5f23fc(44 + _0x43336c * 38, 82);
+              _0x302ec0("Loading core archives…", Math.round(_0x368ac6 / 1048576) + " MB");
+              _0x59fba6();
+            } else if (_0x31d9e2 === "menuload") {
+              const _0x50fa10 = _0xe96ec7 - _0x2e63e0;
+              if (_0x5e60da) {
+                const _0x137ada = Math.min(1, _0x50fa10 / 41943040);
+                _0x5f23fc(10 + _0x137ada * 80, 92);
+              } else {
+                const _0x3582c8 = Math.min(1, _0x50fa10 / 26214400);
+                _0x5f23fc(84 + _0x3582c8 * 12, 96);
+              }
+              _0x302ec0("Loading title menu…", (_0x50fa10 / 1048576).toFixed(1) + " MB");
+              _0x59fba6();
+            }
+          } catch (_0x57ba57) {}
+        }).catch(function () {});
+      }
+      return _0x1f5678;
+    };
+  }
+  window.__ssNotifyBootStage = function (_0x2125eb) {
+    if (_0x2125eb === "premenu-scene-started") {
+      if (_0x31d9e2 === "boot" || _0x31d9e2 === "pass2" || _0x31d9e2 === "premenu") {
+        _0x31d9e2 = "intro_wait";
+        _0x5f23fc(84, 93);
+        _0x59fba6();
+        if (_0x3b8d56) {
+          clearTimeout(_0x3b8d56);
+        }
+        _0x3b8d56 = setTimeout(function () {
+          _0x3b8d56 = null;
+          if (_0x31d9e2 !== "intro_wait") {
+            return;
+          }
+          _0x31d9e2 = "intro_finish";
+          _0x547faf = 100;
+          _0x302ec0("Loading core archives…", "ready");
+          _0x59fba6();
+        }, 160);
+      }
+    } else if (_0x2125eb === "menu-title-loading") {
+      if (_0x31d9e2 === "done" || _0x31d9e2 === "finishing") {
+        return;
+      }
+      if (_0x3b8d56) {
+        clearTimeout(_0x3b8d56);
+        _0x3b8d56 = null;
+      }
+      _0x2e63e0 = _0xe96ec7;
+      if (_0x31d9e2 === "intro" || _0x3f66a5 && _0x3f66a5.classList.contains("ss-boot-hidden")) {
+        _0x5e60da = true;
+        _0x31d9e2 = "menuload";
+        _0x80b03c("Loading title menu…", "preparing menu", 2);
+        _0x5f23fc(14, 94);
+      } else {
+        _0x5e60da = false;
+        _0x106bc1++;
+        if (_0x3f66a5) {
+          _0x3f66a5.classList.remove("ss-boot-hidden");
+        }
+        _0x31d9e2 = "menuload";
+        _0x5f23fc(Math.max(_0x547faf + 1, 86), 97);
+        _0x302ec0("Loading title menu…", "preparing menu");
+        _0x59fba6();
+      }
+    } else if (_0x2125eb === "menu-title-ready") {
+      if (_0x3b8d56) {
+        clearTimeout(_0x3b8d56);
+        _0x3b8d56 = null;
+      }
+      _0x31d9e2 = "finishing";
+      _0x547faf = 100;
+      _0x302ec0("Loading title menu…", "ready");
+      _0x59fba6();
+    }
+  };
+  window.__ssOnEngineCreated = function () {
+    if (_0x31d9e2 === "boot" || _0x31d9e2 === "pass2") {
+      _0x31d9e2 = "premenu";
+      _0x40e22e = _0xe96ec7;
+      _0x5f23fc(44, 84);
+      _0x302ec0("Loading core archives…", "loading bundles");
+      _0x59fba6();
+    }
+  };
+  window.__ssSetBootProgress = function (_0x3a9a53) {
+    if (_0x31d9e2 !== "boot" && _0x31d9e2 !== "pass2") {
+      return;
+    }
+    const _0x5f8d8 = Math.min(1, Math.max(0, Number(_0x3a9a53) || 0));
+    if (_0x31d9e2 === "boot") {
+      if (_0x5f8d8 > _0xa17158) {
+        _0xa17158 = _0x5f8d8;
+      }
+      if (_0xa17158 >= 0.45 && _0x5f8d8 < _0xa17158 - 0.12) {
+        _0x31d9e2 = "pass2";
+        _0x286ac9 = Math.max(24, _0x547faf);
+        _0x5f23fc(_0x286ac9 + _0x5f8d8 * Math.max(12, 44 - _0x286ac9), 45);
+        _0x302ec0("Loading game data…", "streaming core pack");
+        _0x59fba6();
+        return;
+      }
+      const _0x379256 = Math.min(1, _0x5f8d8 / 0.9);
+      _0x5f23fc(4 + _0x379256 * 14, 18);
+      if (_0x5f8d8 >= 0.89) {
+        _0x7ca8c6 = true;
+        _0x302ec0("Loading engine…", "compiling runtime");
+      } else {
+        _0x302ec0("Loading engine…", "downloading runtime");
+      }
+      _0x59fba6();
+    } else if (_0x31d9e2 === "pass2") {
+      _0x5f23fc(_0x286ac9 + _0x5f8d8 * Math.max(12, 44 - _0x286ac9), 45);
+      _0x302ec0("Loading game data…", "streaming core pack");
+      _0x59fba6();
+    }
+  };
+  _0x56e0e4(0);
+  _0x59fba6();
+})();
+const loadingText = document.querySelector("#loading-text");
+let unityInstance = null;
+function unityShowBanner(_0x2cfbd5, _0x581ab5) {
+  if (window.ssTrackBanner) {
+    try {
+      window.ssTrackBanner(_0x2cfbd5, _0x581ab5);
+    } catch (_0x24e6a0) {}
+  }
+  const _0x2e33c4 = document.querySelector("#unity-warning");
+  const _0x54cf0d = document.createElement("div");
+  _0x54cf0d.textContent = String(_0x2cfbd5 == null ? "" : _0x2cfbd5);
+  _0x54cf0d.style = _0x581ab5 == "error" ? "border-left:3px solid #d15858;padding:6px 8px;margin:4px 0;" : _0x581ab5 == "warning" ? "border-left:3px solid #d8a964;padding:6px 8px;margin:4px 0;" : "padding:6px 8px;";
+  _0x2e33c4.appendChild(_0x54cf0d);
+  _0x2e33c4.style.display = "block";
+  console.log("[BANNER:" + _0x581ab5 + "] " + _0x2cfbd5);
+}
+const STREAMING_ASSETS_URL = new URL("StreamingAssets", document.baseURI).href;
+const buildUrl = "Build";
+const config = {
+  dataUrl: buildUrl + "/w-pt.data.unityweb",
+  frameworkUrl: buildUrl + "/w-pt.framework.js.unityweb",
+  codeUrl: buildUrl + "/w-pt.wasm.unityweb",
+  streamingAssetsUrl: STREAMING_ASSETS_URL,
+  companyName: "",
+  productName: "",
+  productVersion: "1.0",
+  showBanner: unityShowBanner,
+  cacheControl: function (_0x1164b3) {
+    return "no-store";
+  }
+};
+(window.__ssZombieCohortHealing || window.ssOfflineReady).then(() => {
+  const _0x36c0dd = document.createElement("script");
+  _0x36c0dd.src = "Build/w-pt.loader.js";
+  _0x36c0dd.onerror = () => {
+    if (loadingText) {
+      loadingText.textContent = "Could not load the game loader. Reload the page to retry.";
+    }
+  };
+  _0x36c0dd.onload = () => {
+    createUnityInstance(document.querySelector("#unity-canvas"), config, _0x11889d => {
+      if (window.__ssSetBootProgress) {
+        window.__ssSetBootProgress(_0x11889d);
+      }
+    }).then(_0x4c2531 => {
+      unityInstance = _0x4c2531;
+      window.unityInstance = _0x4c2531;
+      if (window.__ssOnEngineCreated) {
+        window.__ssOnEngineCreated();
+      }
+      console.log("[harness] Unity instance ready");
+      (function _0x3adb87() {
+        if (!navigator.wakeLock || typeof navigator.wakeLock.request !== "function") {
+          return;
+        }
+        let _0xda4b28 = null;
+        let _0x2ceacd = false;
+        async function _0x4add56() {
+          const _0x2ec3df = document.visibilityState === "visible" && document.hasFocus();
+          if (!_0x2ec3df) {
+            const _0x3fbe0c = _0xda4b28;
+            _0xda4b28 = null;
+            if (_0x3fbe0c && !_0x3fbe0c.released) {
+              try {
+                await _0x3fbe0c.release();
+              } catch (_0x552d74) {}
+            }
+            return;
+          }
+          if (_0xda4b28 && !_0xda4b28.released || _0x2ceacd) {
+            return;
+          }
+          _0x2ceacd = true;
+          try {
+            const _0x4dc3c1 = await navigator.wakeLock.request("screen");
+            if (document.visibilityState === "visible" && document.hasFocus()) {
+              _0xda4b28 = _0x4dc3c1;
+              _0x4dc3c1.addEventListener("release", function () {
+                if (_0xda4b28 === _0x4dc3c1) {
+                  _0xda4b28 = null;
+                }
+                if (document.visibilityState === "visible" && document.hasFocus()) {
+                  _0x4add56();
+                }
+              }, {
+                once: true
+              });
+            } else {
+              try {
+                await _0x4dc3c1.release();
+              } catch (_0x25c0c5) {}
+            }
+          } catch (_0x5efafa) {} finally {
+            _0x2ceacd = false;
+          }
+        }
+        document.addEventListener("visibilitychange", _0x4add56);
+        window.addEventListener("focus", _0x4add56);
+        window.addEventListener("blur", _0x4add56);
+        _0x4add56();
+      })();
+    }).catch(_0x2fa998 => {
+      if (loadingText) {
+        loadingText.textContent = "Error: " + _0x2fa998;
+      }
+      console.error(_0x2fa998);
+    });
+  };
+  document.body.appendChild(_0x36c0dd);
+}).catch(_0x57bac2 => {
+  if (loadingText) {
+    loadingText.textContent = "Offline Init Error: " + _0x57bac2;
+  }
+  console.error(_0x57bac2);
+});
+</script></body></html>

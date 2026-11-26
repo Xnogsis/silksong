@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "scope": "shell-and-engine-bootstrap",
+  "version": "5847c5d1fc1c0916b1dfa5652242c328c0605666410d7c6bd7170d9d72c3f94a",
+  "totalBytes": 962447,
+  "entries": [
+    {
+      "path": "index.html",
+      "url": "index.html",
+      "bytes": 20555,
+      "sha256": "8c70b52b0e68622a4b68c39d4b9433ea081bdb4b0ef5dd590b9b50092ff1fac1",
+      "mime": "text/html"
+    },
+    {
+      "path": "favicon.ico",
+      "url": "favicon.ico",
+      "bytes": 15086,
+      "sha256": "f03d7717acd4f3538399a93d4dc07ed803750a11fe3f1dfc1b5cd7f15dd7a311",
+      "mime": "image/x-icon"
+    },
+    {
+      "path": "TemplateData/favicon.ico",
+      "url": "TemplateData/favicon.ico",
+      "bytes": 15086,
+      "sha256": "f03d7717acd4f3538399a93d4dc07ed803750a11fe3f1dfc1b5cd7f15dd7a311",
+      "mime": "image/x-icon"
+    },
+    {
+      "path": "TemplateData/style.css",
+      "url": "TemplateData/style.css",
+      "bytes": 5105,
+      "sha256": "517bdacda93ad51bdb246f9b6c9a3e34717c2d97bfcf18ae7b27592d18f4524e",
+      "mime": "text/css"
+    },
+    {
+      "path": "crashtrack.js",
+      "url": "crashtrack.js",
+      "bytes": 31082,
+      "sha256": "061ca72c5d1bf44375472723ee05481bbe344217c49c09f981d3e4a45c6e4f83",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "anim-trace.js",
+      "url": "anim-trace.js",
+      "bytes": 20236,
+      "sha256": "dcc3f73e174bc812f44f0045eabbb290329f16197ace10e19db1225ab7c6398b",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "save-tools.js",
+      "url": "save-tools.js",
+      "bytes": 44487,
+      "sha256": "0a0b22519141dc35a25ae86258d8574d03d67e6eb7b8d69af1cb46c351c86813",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "save-ui.js",
+      "url": "save-ui.js",
+      "bytes": 37659,
+      "sha256": "19a5da5b8a15791234c86ab942a97793e6715a57971e60ae2dcd4d86eb4ed6f4",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "ss-save-autocopy.js",
+      "url": "ss-save-autocopy.js",
+      "bytes": 37984,
+      "sha256": "f7add88eb1d2a80efa767f8d0af1deee51e8547d85a30227732c268df31b07e5",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "offline-core.js",
+      "url": "offline-core.js",
+      "bytes": 32269,
+      "sha256": "be0f5f64a9c743e14fd52ae4b00ed67e935d82d068dd00b177f2a84b4b225d71",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "offline.js",
+      "url": "offline.js",
+      "bytes": 38432,
+      "sha256": "41f8eb2b8baf8b32d8e984c89285155427aa313d2f7e2181a56c556bc05eba51",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "pause-on-blur.js",
+      "url": "pause-on-blur.js",
+      "bytes": 27875,
+      "sha256": "4c2bcc5aba9afdf443ace70dd54e49646534fd2d751c60d58d3163a7bedf6b81",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "Build/w-pt.loader.js",
+      "url": "Build/w-pt.loader.js",
+      "bytes": 530682,
+      "sha256": "b438cefc47795f38b7619cafef6a5ec01a07f58452a89a15cf518694756c37c5",
+      "mime": "application/javascript"
+    },
+    {
+      "path": "Build/w-pt.framework.js.unityweb",
+      "url": "Build/w-pt.framework.js.unityweb",
+      "bytes": 105909,
+      "sha256": "2efdda897e1a436357b17f72620027681bad2dbe1a7c0f429fe690e6f7d4db87",
+      "mime": "application/octet-stream"
+    }
+  ]
+}
